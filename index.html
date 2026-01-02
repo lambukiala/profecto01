@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css" integrity="sha512-5Hs3dF2AEPkpNAR7UiOHba+lRSJNeM2ECkwxUIxC1Q/FLycGTbNapWXB4tP889k5T5Ju8fs4b1P5z/iB4nMfSQ==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <!-- bootstrap -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header>
+        <input type="checkbox" name="" id="chk1">
+        <div class="logo"><h1>Livraria</h1></div>
+        <div class="search-box">
+            <form action="">
+                <input type="text" name="search" id="srch" placeholder="Search">
+                <button type="submit"><i class="fa fa-search"></i></button>
+            </form>
+        </div>
+        <ul class="posicion">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Temas</a></li>
+            <li><a href="#">Autor</a></li>
+            <li><a href="#">Contactos</a></li>
+            <li>
+                <a class="color" href="#"><i class="fa fa-user"></i></i></a>
+                <a class="color" href="#"><i class="fa fa-heart"></i></a>
+            </li>
+        </ul>
+        <div class="menu">
+            <label for="chk1">
+                <i class="fa fa-bars"></i>
+            </label>
+        </div>
+    </header>
+
+    <section class="slider">
+        <div class="interface">
+            <div class="slider-conteiner">
+
+                <div class="slider-box ativo">
+                    <img src="img/imagem04.jpg" alt="imagem">
+                    <div class="texto-slider">
+                        <h2>5% de desconto</h2>
+                        <P>Aproveite e compre o novo livro de August curry <br> Nunca desista de seus sonhos.</P>
+                    </div>
+                </div>
+                <div class="slider-box">
+                    <img src="img/imagem02.jpg" alt="imagem">
+                    <div class="texto-slider">
+                        <h2>SLIDER02</h2>
+                        <P>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit delectus libero obcaecati corrupti.</P>
+                    </div>
+                </div>
+                <div class="slider-box">
+                    <img src="img/imagem03.jpg" alt="imagem">
+                    <div class="texto-slider">
+                        <h2>SLIDER03</h2>
+                        <P>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit delectus libero obcaecati corrupti.</P>
+                    </div>
+                </div>
+                <div class="slider-box">
+                    <img src="img/imagem04.jpg" alt="imagem">
+                    <div class="texto-slider">
+                        <h2>SLIDER04</h2>
+                        <P>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit delectus libero obcaecati corrupti.</P>
+                    </div>
+                </div>
+                <div class="slider-box">
+                    <img src="img/imagem05.jpg" alt="imagem">
+                    <div class="texto-slider">
+                        <h2>SLIDER05</h2>
+                        <P>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Fugit delectus libero obcaecati corrupti.</P>
+                    </div>
+                </div>
+            </div>
+            <!-- setas -->
+            <div class="setas">
+                <button id="anterior"><i class="bi bi-caret-left-fill"></i></button>
+                <button id="proxima"><i class="bi bi-caret-right-fill"></i></button>
+            </div>
+            <!-- botoes de navegacao -->
+             <div class="btn-nav-box">
+                <div class="btn-nav ativo"></div>
+                <div class="btn-nav"></div>
+                <div class="btn-nav"></div>
+                <div class="btn-nav"></div>
+                <div class="btn-nav"></div>
+             </div>
+        </div>
+    </section>
+   
+     <div class="card-content">
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/dale.jpg" alt="">
+                </div>
+                <div class="category"><a href="detalhes.html">Dale Carnegie</a> </div>
+                <div class="heading"> Como Fazer Amigos e Influenciar pessoas
+                    <div class="author"> 42 <span class="name">000</span>Kz</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/quem.jpg" alt="">
+                </div>
+                <div class="category"><a href="detalhes.html">Napoleon Hill</a>  </div>
+                <div class="heading"> Quem pensa Enriquece
+                    <div class="author"> 50 <span class="name">000</span>Kz</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/livro01.jpg" alt="">
+                </div>
+                <div class="category"> <a href="detalhes.html">August curry</a>  </div>
+                <div class="heading"> Nunca desista de seus sonhos
+                    <div class="author"> 75 <span class="name">000</span>Kz</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/livro02.jpg" alt="">
+                </div>
+                <div class="category"> <a href="detalhes.html">August curry</a>  </div>
+                <div class="heading"> O homen mais inteligente do mundo
+                    <div class="author"> 85 <span class="name">000</span>Kz</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/livro03.jpg" alt="">
+                </div>
+                <div class="category"> <a href="detalhes.html">August curry</a> </div>
+                <div class="heading"> Armadilhas da mente
+                    <div class="author"> 20 <span class="name">000</span>Kz</div>
+                </div>
+            </div>
+        </div> 
+        <div class="card-content">
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem03.jpg" alt="">
+                </div>
+                <div class="category"><a href="">Illustration</a>  </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem05.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a>  </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem04.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem02.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem01.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-content">
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem01.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem02.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem03.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem04.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem05.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+        </div>
+        <div class="card-content">
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem01.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem02.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem03.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem04.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+            <div class="card">
+                <div class="card-image">
+                    <img src="img/imagem05.jpg" alt="">
+                </div>
+                <div class="category"> <a href="">Illustration</a> </div>
+                <div class="heading"> A heading that must span over two lines
+                    <div class="author"> By <span class="name">Abi</span> 4 days ago</div>
+                </div>
+            </div>
+        </div>
+        
+
+
+    <script src="JS/index.js"></script>
+</body>
+</html>
